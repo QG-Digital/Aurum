@@ -1,0 +1,302 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Aurum - Rodapés Premium</title>
+    
+    <!-- ✨ FAVICON - ÍCONE DA ABA DO NAVEGADOR ✨ -->
+    <link rel="icon" href="logo.png" type="image/png">
+
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Cookie Notice -->
+    <div id="cookie-notice" class="cookie-notice">
+        <div class="cookie-content">
+            <p>Este site utiliza cookies para melhorar sua experiência. Ao continuar navegando, você concorda com nossa política de cookies.</p>
+            <button id="accept-cookies" class="btn-cookie">Aceitar</button>
+        </div>
+    </div>
+
+    <!-- Hero Section -->
+    <section id="hero-section" class="hero-section">
+        <div class="hero-background">
+            <div class="golden-particles"></div>
+            <div class="golden-glow"></div>
+        </div>
+        
+        <header class="header">
+            <div class="logo">
+                <img src="logo.png" alt="Aurum Logo">
+                AURUM
+            </div>
+        </header>
+
+        <div class="hero-content">
+            <div class="hero-info">
+                <div class="manufacturer-info">
+                    <img src="https://flagcdn.com/w40/br.png" alt="Brasil" class="brazil-flag">
+                    <span>Indústria Nacional</span>
+                </div>
+                <h1 class="product-title">Rodapés Premium</h1>
+                <p class="product-subtitle">Transforme seus ambientes com elegância e sofisticação</p>
+                <button id="know-more-btn" class="btn-primary">Conhecer Produtos</button>
+                
+                <div class="hero-image-mobile">
+                    <img src="rodapegrande2.png" alt="Rodapé Premium em ambiente">
+                </div>
+            </div>
+            
+            <div class="hero-product">
+                <img src="rodapegrande.png" alt="Rodapé Premium" class="product-image">
+            </div>
+        </div>
+    </section>
+
+    <!-- Main Navigation -->
+    <nav id="main-navigation" class="main-navigation hidden">
+        <div class="nav-container">
+            <div class="logo-nav">
+                <img src="logo.png" alt="Aurum Logo">
+                AURUM
+            </div>
+            <div class="nav-buttons">
+                <button class="nav-btn active" data-section="products">
+                    <img src="produto.png" alt="Ícone Produtos" class="nav-icon">
+                    <span>Produtos</span>
+                </button>
+                <button class="nav-btn" data-section="about">
+                    <img src="empresa.png" alt="Ícone Sobre a Empresa" class="nav-icon">
+                    <span>Sobre</span>
+                </button>
+                <button class="nav-btn" data-section="advantages">
+                    <img src="vantagem.png" alt="Ícone Vantagens" class="nav-icon">
+                    <span>Vantagens</span>
+                </button>
+                <button class="nav-btn" data-section="inspirations">
+                    <img src="inspiracao.png" alt="Ícone Inspirações" class="nav-icon">
+                    <span>Inspirações</span>
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Products Section -->
+    <section id="products-section" class="products-section hidden">
+        <div class="products-container">
+            <div class="product-navigation">
+                <div class="nav-indicators" id="nav-indicators"></div>
+            </div>
+            
+            <div class="product-display" id="product-display">
+                <!-- Product content will be inserted here by JS -->
+            </div>
+        </div>
+        
+        <div class="discover-section">
+            <button id="discover-btn" class="btn-discover">Entrar em Contato</button>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about-section" class="content-section hidden">
+        <div class="content-container">
+            <div class="content-header">
+                <h2>Sobre a Aurum</h2>
+                <div class="header-line"></div>
+            </div>
+            <div class="about-content">
+                <div class="about-text">
+                    <p class="lead-text">Há mais de 15 anos no mercado, a Aurum se consolidou como referência em rodapés de poliestireno de alta qualidade.</p>
+                    <p>Nossa empresa nasceu da paixão por transformar ambientes através de detalhes que fazem a diferença. Combinamos tradição artesanal com tecnologia de ponta para criar produtos que superam expectativas.</p>
+                    <p>Cada rodapé Aurum é resultado de um processo cuidadoso que vai desde a seleção das melhores matérias-primas até o controle rigoroso de qualidade, garantindo produtos que agregam valor e beleza aos seus projetos.</p>
+                </div>
+                <div class="about-highlights">
+                    <div class="highlight-item">
+                        <div class="highlight-number">15+</div>
+                        <div class="highlight-text">Anos de experiência</div>
+                    </div>
+                    <div class="highlight-item">
+                        <div class="highlight-number">50k+</div>
+                        <div class="highlight-text">Projetos realizados</div>
+                    </div>
+                    <div class="highlight-item">
+                        <div class="highlight-number">100%</div>
+                        <div class="highlight-text">Satisfação garantida</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Advantages Section -->
+    <section id="advantages-section" class="content-section hidden">
+        <div class="content-container">
+            <div class="content-header">
+                <h2>Nossas Vantagens</h2>
+                <div class="header-line"></div>
+            </div>
+            <div class="advantages-content">
+                <p class="lead-text">Trabalhamos exclusivamente com poliestireno de alta densidade, um material revolucionário que oferece benefícios únicos para seus projetos.</p>
+                
+                <div class="advantages-grid">
+                    <div class="advantage-card">
+                        <div class="advantage-icon">🏗️</div>
+                        <h3>Poliestireno de Alta Densidade</h3>
+                        <ul>
+                            <li>Resistente à umidade</li>
+                            <li>Não deforma com o tempo</li>
+                            <li>Fácil de cortar e instalar</li>
+                            <li>Aceita qualquer tipo de tinta</li>
+                        </ul>
+                    </div>
+                    
+                    <div class="advantage-card">
+                        <div class="advantage-icon">✨</div>
+                        <h3>Acabamento Premium</h3>
+                        <ul>
+                            <li>Superfície lisa e uniforme</li>
+                            <li>Sem imperfeições</li>
+                            <li>Pronto para pintura</li>
+                            <li>Durabilidade superior</li>
+                        </ul>
+                    </div>
+                    
+                    <div class="advantage-card">
+                        <div class="advantage-icon">🌱</div>
+                        <h3>Sustentabilidade</h3>
+                        <ul>
+                            <li>Material 100% reciclável</li>
+                            <li>Processo produtivo limpo</li>
+                            <li>Baixo impacto ambiental</li>
+                            <li>Certificação ISO 14001</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Inspirations Section -->
+    <section id="inspirations-section" class="content-section hidden">
+        <div class="content-container">
+            <div class="content-header">
+                <h2>Inspirações</h2>
+                <div class="header-line"></div>
+            </div>
+            <div class="inspirations-content">
+                <p class="lead-text">Veja como nossos rodapés transformam ambientes reais. Inspire-se com projetos executados por profissionais.</p>
+                
+                <div class="inspirations-grid">
+                    <div class="inspiration-card" data-src="https://images.pexels.com/photos/1571460/pexels-photo-1571460.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750">
+                        <img src="https://images.pexels.com/photos/1571460/pexels-photo-1571460.jpeg?auto=compress&cs=tinysrgb&w=600&h=400" alt="Sala Moderna">
+                        <div class="inspiration-overlay">
+                            <h3>Sala de Estar Moderna</h3>
+                            <p>Rodapé minimalista em ambiente contemporâneo</p>
+                        </div>
+                    </div>
+                    
+                    <div class="inspiration-card" data-src="https://images.pexels.com/photos/1743229/pexels-photo-1743229.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750">
+                        <img src="https://images.pexels.com/photos/1743229/pexels-photo-1743229.jpeg?auto=compress&cs=tinysrgb&w=600&h=400" alt="Quarto Clássico">
+                        <div class="inspiration-overlay">
+                            <h3>Quarto Clássico</h3>
+                            <p>Rodapé decorativo em quarto elegante</p>
+                        </div>
+                    </div>
+                    
+                    <div class="inspiration-card" data-src="https://images.pexels.com/photos/1957477/pexels-photo-1957477.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750">
+                        <img src="https://images.pexels.com/photos/1957477/pexels-photo-1957477.jpeg?auto=compress&cs=tinysrgb&w=600&h=400" alt="Escritório">
+                        <div class="inspiration-overlay">
+                            <h3>Escritório Corporativo</h3>
+                            <p>Rodapé premium em ambiente profissional</p>
+                        </div>
+                    </div>
+                    
+                    <div class="inspiration-card" data-src="https://images.pexels.com/photos/1599791/pexels-photo-1599791.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750">
+                        <img src="https://images.pexels.com/photos/1599791/pexels-photo-1599791.jpeg?auto=compress&cs=tinysrgb&w=600&h=400" alt="Cozinha">
+                        <div class="inspiration-overlay">
+                            <h3>Cozinha Gourmet</h3>
+                            <p>Rodapé resistente à umidade</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Form Screen -->
+    <section id="contact-screen" class="contact-screen hidden">
+        <div class="contact-container">
+            <button id="close-contact" class="close-modal-btn">✕</button>
+            
+            <div class="contact-header">
+                <h2>Solicite um Contato</h2>
+                <p>Preencha os dados abaixo e nossa equipe retornará em breve.</p>
+            </div>
+            
+            <form id="contact-form" class="contact-form">
+                <div class="form-row">
+                    <div class="form-group">
+                        <input type="text" name="name" placeholder="Seu nome completo" required>
+                    </div>
+                    <div class="form-group">
+                        <input type="text" id="contact-phone" name="contact" placeholder="WhatsApp ou telefone" required>
+                    </div>
+                </div>
+                
+                <div class="form-group">
+                    <select name="reason" required>
+                        <option value="">Selecione o motivo do contato</option>
+                        <option value="orcamento">Solicitar orçamento</option>
+                        <option value="duvidas">Tirar dúvidas</option>
+                        <option value="representante">Ser representante</option>
+                        <option value="outros">Outros</option>
+                    </select>
+                </div>
+                
+                <div class="form-group">
+                    <textarea name="message" placeholder="Descreva seu projeto ou dúvida" rows="4"></textarea>
+                </div>
+                
+                <button type="submit" class="btn-submit">
+                    <span>Enviar Solicitação</span>
+                    <div class="btn-arrow">→</div>
+                </button>
+            </form>
+        </div>
+    </section>
+
+    <!-- Thank You Screen -->
+    <section id="thank-you-screen" class="thank-you-screen hidden">
+        <div class="thank-you-content">
+            <div class="logo-large">
+                <img src="logo.png" alt="Aurum Logo">
+            </div>
+            <h1 class="slogan">Obrigado pelo seu contato!</h1>
+            <p>Entraremos em contato em breve.</p>
+            <button id="back-btn" class="btn-back hidden">Voltar aos Produtos</button>
+        </div>
+    </section>
+
+    <!-- Image Modal for Inspirations -->
+    <div id="image-modal" class="image-modal hidden">
+        <span id="close-image-modal" class="close-modal-btn">&times;</span>
+        <div class="modal-content">
+            <img src="" alt="Inspiração em tela cheia" id="modal-image-src">
+        </div>
+    </div>
+
+    <!-- Specs Modal for Products -->
+    <div id="specs-modal" class="specs-modal hidden">
+        <div class="specs-modal-content">
+            <span id="close-specs-modal" class="close-modal-btn">&times;</span>
+            <h3 id="specs-modal-title"></h3>
+            <ul id="specs-modal-list"></ul>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
